@@ -1,0 +1,15 @@
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #000000;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --color-primario: #00bcd4;
+  --color-secundario: #009688;
+  --color-fondo: #121212;
+  --color-texto: #000000;
+  --radio: 8px;
+  --sombra: 0 4px 10px rgba(0,0,0,0.3);
+}

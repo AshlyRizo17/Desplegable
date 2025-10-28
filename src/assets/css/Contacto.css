@@ -1,0 +1,77 @@
+/* Styling for the main section */
+section {
+  max-width: 600px; /* Limits the form width on larger screens */
+  margin: 40px auto; /* Centers the form on the page */
+  padding: 30px;
+  border: 1px solid #ccc; /* Light border around the section */
+  border-radius: 8px; /* Slightly rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  background-color: #fff; /* White background for the form area */
+}
+
+/* Styling for the main heading */
+h2 {
+  text-align: center;
+  color: #000000;
+  margin-bottom: 25px;
+  font-size: 2em;
+}
+
+/* Styling for the form's structural divisions */
+form div {
+  margin-bottom: 15px;
+}
+
+/* Styling for the labels */
+label {
+  display: block; /* Makes the label take up the full width */
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Styling for text inputs and textarea */
+input[type="text"],
+textarea {
+  width: 100%; /* Makes inputs fill the container width */
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box; /* Ensures padding doesn't increase total width */
+  font-size: 16px;
+  transition: border-color 0.3s; /* Smooth transition for focus effect */
+}
+
+/* Focus effect for inputs and textarea */
+input[type="text"]:focus,
+textarea:focus {
+  border-color: #007bff; /* Highlight color on focus */
+  outline: none; /* Removes the default browser outline */
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* Specific styling for the textarea */
+textarea {
+  resize: vertical; /* Allows vertical resizing only */
+  min-height: 120px; /* Ensures the message box is a decent size */
+}
+
+/* Styling for the submit button */
+button[type="submit"] {
+  display: block;
+  width: 100%; /* Makes the button full width */
+  padding: 12px;
+  background-color: #28a745; /* Green color for the primary action */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 18px;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for the submit button */
+button[type="submit"]:hover {
+  background-color: #218838; /* Slightly darker green on hover */
+}
